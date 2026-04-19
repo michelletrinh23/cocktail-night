@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#fff6f1" />
+<title>Cocktail Night</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="blob blob--one" aria-hidden="true"></div>
+  <div class="blob blob--two" aria-hidden="true"></div>
+  <div class="blob blob--three" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- HERO -->
+    <header class="hero">
+      <span class="eyebrow">
+        <span class="dot"></span> tonight's menu <span class="dot"></span>
+      </span>
+      <h1 class="hero__title">Cocktail <em>Night</em></h1>
+      <p class="hero__subtitle">Two easy shaken cocktails for the night</p>
+      <p class="hero__intro">Pick your drink, shake it up, and enjoy.</p>
+      <div class="hero__divider" aria-hidden="true">
+        <span></span><span class="sparkle">&#10022;</span><span></span>
+      </div>
+    </header>
+
+    <!-- RECIPES -->
+    <section class="menu" aria-label="Cocktail menu">
+
+      <!-- DRINK 1 -->
+      <article class="card card--lychee">
+        <div class="card__sticker" aria-hidden="true">No. 01</div>
+        <div class="card__head">
+          <h2 class="card__name">Lychee Martini</h2>
+          <p class="card__glass">
+            <span class="icon">&#127864;</span>
+            Cocktail glass / coupe
+          </p>
+        </div>
+
+        <div class="card__body">
+          <div class="card__section">
+            <h3 class="card__heading">Ingredients</h3>
+            <ul class="ingredients">
+              <li><span class="qty">2 oz</span><span>vodka</span></li>
+              <li><span class="qty">1 oz</span><span>lychee syrup</span></li>
+              <li><span class="qty">0.5 oz</span><span>lemon juice</span></li>
+              <li><span class="qty">&mdash;</span><span>ice</span></li>
+              <li><span class="qty">&mdash;</span><span>skewered lychee for garnish</span></li>
+            </ul>
+          </div>
+
+          <div class="card__section">
+            <h3 class="card__heading">How to make it</h3>
+            <ol class="instructions">
+              <li>Add vodka, lychee syrup, lemon juice, and ice to a shaker.</li>
+              <li>Shake hard until well chilled.</li>
+              <li>Strain into a cocktail glass or coupe.</li>
+              <li>Garnish with a skewered lychee.</li>
+            </ol>
+          </div>
+
+          <div class="card__section">
+            <h3 class="card__heading">Flavor notes</h3>
+            <div class="tags">
+              <span class="tag">floral</span>
+              <span class="tag">citrusy</span>
+              <span class="tag">lightly sweet</span>
+              <span class="tag">smooth</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- DRINK 2 -->
+      <article class="card card--strawberry">
+        <div class="card__sticker" aria-hidden="true">No. 02</div>
+        <div class="card__head">
+          <h2 class="card__name">Strawberry Soju Sour</h2>
+          <p class="card__glass">
+            <span class="icon">&#127865;</span>
+            Cocktail glass or rocks glass
+          </p>
+        </div>
+
+        <div class="card__body">
+          <div class="card__section">
+            <h3 class="card__heading">Ingredients</h3>
+            <ul class="ingredients">
+              <li><span class="qty">2 oz</span><span>strawberry soju</span></li>
+              <li><span class="qty">0.75 oz</span><span>lemon juice</span></li>
+              <li><span class="qty">0.5 oz</span><span>simple syrup</span></li>
+              <li><span class="qty">opt.</span><span>2&ndash;3 raspberries</span></li>
+              <li><span class="qty">&mdash;</span><span>ice</span></li>
+            </ul>
+          </div>
+
+          <div class="card__section">
+            <h3 class="card__heading">How to make it</h3>
+            <ol class="instructions">
+              <li>If using raspberries, muddle them in the shaker first.</li>
+              <li>Add strawberry soju, lemon juice, simple syrup, and ice.</li>
+              <li>Shake well.</li>
+              <li>Strain into a glass.</li>
+              <li>Garnish with raspberries if desired.</li>
+            </ol>
+          </div>
+
+          <div class="card__section">
+            <h3 class="card__heading">Flavor notes</h3>
+            <div class="tags">
+              <span class="tag">bright</span>
+              <span class="tag">fruity</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <footer class="footer">
+      <p class="footer__line">
+        <span class="sparkle">&#10022;</span>
+        shake, sip, repeat
+        <span class="sparkle">&#10022;</span>
+      </p>
+      <p class="footer__sub">cheers, loves &mdash; enjoy the night</p>
+    </footer>
+  </main>
+</body>
+</html>
